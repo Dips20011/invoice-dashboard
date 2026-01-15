@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes slowZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.02); }
+}
+
+.bg-zoom {
+  animation: slowZoom 80s ease-in-out infinite alternate;
+}
+
+
+/* ===== INPUT FIELDS ===== */
+.input {
+  @apply
+    w-full
+    px-4 py-3
+    rounded-lg
+    border border-gray-300
+    bg-white
+    text-gray-900
+    placeholder-gray-400
+    focus:outline-none
+    focus:ring-2
+    focus:ring-[#1e3a8a]
+    focus:border-[#1e3a8a]
+    transition;
+}
+
+/* ===== PRIMARY BUTTON ===== */
+.btn-primary {
+  @apply
+    bg-gradient-to-r
+    from-[#1e3a8a]
+    to-[#1e40af]
+    text-white
+    px-8 py-3
+    rounded-xl
+    font-semibold
+    shadow-lg
+    hover:scale-105
+    transition-all
+    duration-300;
+}
+
+/* ===== SECONDARY BUTTON ===== */
+.btn-secondary {
+  @apply
+    bg-white
+    text-[#1e3a8a]
+    px-6 py-3
+    rounded-xl
+    font-semibold
+    border border-[#1e3a8a]
+    hover:bg-[#1e3a8a]/10
+    transition;
+}
+
+/* ===== DANGER BUTTON ===== */
+.btn-danger {
+  @apply
+    bg-red-500
+    text-white
+    px-6 py-3
+    rounded-xl
+    font-semibold
+    hover:bg-red-600
+    transition;
+}
+@keyframes bgZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+@keyframes bgZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeUp {
+  animation: fadeUp 0.8s ease-out;
+}
+
+
+
+
+
+
+
+
